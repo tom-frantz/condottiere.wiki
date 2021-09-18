@@ -24,6 +24,7 @@
 
 ### Orders
 - Units can be assigned orders 
+- Units get general objectives from higher up
   
 ## Terrain
 - Terrain will consist of a 2d grid, where each tile has a 
@@ -46,6 +47,9 @@
     - If a unit can theoretically see every tile, it will take them time to complete recon on tiles, hence the enemy army will not become suddenly completely visible. 
 
 ## Commanders and Characters
+### Command structures
+- Company is the smallest level of unit (80-250 people on wikipedia)
+- 
 TODO
 
 ## Government and Policies 

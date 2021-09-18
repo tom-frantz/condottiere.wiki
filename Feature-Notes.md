@@ -12,7 +12,6 @@
 ### Unit Equipment and Composition
 - Units will have certain features that effect their ability to fight
   - Equipment type
-  
 - Equipment types can have variants (I.E. Flak 18 vs Flak 41 in WW2 German artillery)
 - Equipment has certain features, which differ for each type of equipment.
   - Cost

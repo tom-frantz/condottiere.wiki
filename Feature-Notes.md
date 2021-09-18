@@ -1,10 +1,26 @@
 # Items
 
 ## Combat
+### Battle
 - Units will engage in combat
 - The following features have impact on the scores of damage
   - Terrain
-  - Unit equipment ( 
+  - Unit equipment 
+- These are other features that will be important in combat
+  - Current unit orders; units cannot attack when moving, etc.
+
+### Unit Equipment and Composition
+- Units will have certain features that effect their ability to fight
+  - Equipment type
+  
+- Equipment types can have variants (I.E. Flak 18 vs Flak 41 in WW2 German artillery)
+- Equipment has certain features, which differ for each type of equipment.
+  - Cost
+  - Reliability (How often it breaks)
+  - Damage 
+  - Damage Type (high explosive, armour piercing, etc.)
+- Some equipment should be able to perform in multiple roles (This can be on equipment type as well as variants)
+  - I.E. some AA guns could also be AT guns
   
 ## Terrain
 - Terrain will consist of a 2d grid, where each tile has a 

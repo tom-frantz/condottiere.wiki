@@ -1,7 +1,8 @@
 # Items
 
-## Combat
+## Combat and Command
 ### Battle
+- General notes: 100m^2 ~ One company @ 100-250 people 
 - Units will engage in combat
 - The following features have impact on the scores of damage
   - Terrain
@@ -20,6 +21,9 @@
   - Damage Type (high explosive, armour piercing, etc.)
 - Some equipment should be able to perform in multiple roles (This can be on equipment type as well as variants)
   - I.E. some AA guns could also be AT guns
+
+### Orders
+- Units can be assigned orders 
   
 ## Terrain
 - Terrain will consist of a 2d grid, where each tile has a 

@@ -1,0 +1,34 @@
+# Items
+
+## Combat
+- Units will engage in combat
+- The following features have impact on the scores of damage
+  - Terrain
+  - Unit equipment ( 
+  
+## Terrain
+- Terrain will consist of a 2d grid, where each tile has a 
+  - Height (from the ground level)
+  - Coverage type and amount (Foliage, buildings, etc)
+  - Modifiers for 
+    - Unit speed
+    - Unit concealment (stealth)
+    - Unit cover 
+
+## Information
+### Visibility
+- Units will have line of sight to different tiles
+  - If they look through other tiles (I.E. forests, urban), it will limit their level of visibility on the end tile
+
+### Reconnaissance
+- Units can provide recon as an objective or just through their normal operations
+- Recon findings are known to the entire armed forces
+  - Enemies are hidden behind a complex fog of war.
+    - If a unit can theoretically see every tile, it will take them time to complete recon on tiles, hence the enemy army will not become suddenly completely visible. 
+
+## Commanders and Characters
+TODO
+
+## Government and Policies 
+- The military can set policies of war (No retreat, execute war prisioners) etc that have certain effects on the army
+TODO
